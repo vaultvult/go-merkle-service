@@ -20,3 +20,5 @@ internal/merkle      -> concurrent tree construction, proof generation, verifica
 internal/worker      -> bounded worker pool + batch Merkle root helper
 internal/api         -> HTTP handlers, middleware, JSON encoding/decoding
 internal/config      -> environment-based configuration
+
+> Earlier standalone verifier: [go-merkle-verifier](https://github.com/vaultvult/go-merkle-verifier)
