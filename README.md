@@ -22,3 +22,5 @@ internal/api         -> HTTP handlers, middleware, JSON encoding/decoding
 internal/config      -> environment-based configuration
 
 > Earlier standalone verifier: [go-merkle-verifier](https://github.com/vaultvult/go-merkle-verifier)
+
+> Earlier standalone verifier: [go-merkle-verifier](https://github.com/vaultvult/go-merkle-verifier)
